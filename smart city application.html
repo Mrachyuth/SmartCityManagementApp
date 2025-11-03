@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart City Management Application</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    body {margin:0;font-family:Arial, sans-serif;scroll-behavior:smooth;}
+    header {background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),url('https://images.unsplash.com/photo-1505761671935-60b3a7427bad?auto=format&fit=crop&w=1350&q=80');background-size:cover;color:#fff;text-align:center;padding:100px 20px;}
+    header h1 {font-size:3rem;margin-bottom:10px;}
+    header p {font-size:1.2rem;}
+    nav {position:fixed;top:0;width:100%;background:#0a4d68;color:#fff;display:flex;justify-content:center;z-index:1000;}
+    nav ul {list-style:none;margin:0;padding:10px;display:flex;}
+    nav li {margin:0 15px;}
+    nav a {color:#fff;text-decoration:none;font-weight:bold;}
+    section {padding:60px 20px;max-width:1000px;margin:auto;}
+    section h2 {text-align:center;margin-bottom:20px;color:#0a4d68;}
+    .cards {display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;}
+    .card {background:#f4f4f4;padding:20px;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,0.1);text-align:center;}
+    .card i {font-size:2rem;color:#0a4d68;margin-bottom:10px;}
+    .roles {display:flex;flex-wrap:wrap;gap:20px;justify-content:center;}
+    .role {flex:1;min-width:250px;background:#f9f9f9;padding:20px;border-radius:10px;text-align:center;box-shadow:0 2px 6px rgba(0,0,0,0.1);}
+    form {display:flex;flex-direction:column;max-width:500px;margin:auto;}
+    form input, form textarea {margin-bottom:15px;padding:10px;border:1px solid #ccc;border-radius:5px;}
+    form button {padding:12px;background:#0a4d68;color:#fff;border:none;border-radius:5px;cursor:pointer;}
+    form button:hover {background:#097bbf;}
+    footer {background:#0a4d68;color:#fff;text-align:center;padding:20px;margin-top:40px;}
+  </style>
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="#intro">Introduction</a></li>
+      <li><a href="#objectives">Objectives</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#roles">Roles</a></li>
+      <li><a href="#vision">Vision</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header>
+    <h1>Smart City Management Application</h1>
+    <p>Building smarter, connected, and sustainable cities with technology</p>
+  </header>
+
+  <section id="intro">
+    <h2>Introduction</h2>
+    <p>The Smart City Management Application is designed to simplify city management by providing a centralized digital platform. It helps administrators manage data and citizens to access information, report issues, and share feedback.</p>
+  </section>
+
+  <section id="objectives">
+    <h2>Objectives</h2>
+    <div class="cards">
+      <div class="card"><i class="fa-solid fa-database"></i><p>Organize and manage city infrastructure and services data.</p></div>
+      <div class="card"><i class="fa-solid fa-eye"></i><p>Ensure transparency and accessibility for citizens.</p></div>
+      <div class="card"><i class="fa-solid fa-users"></i><p>Promote community engagement through feedback and reporting.</p></div>
+      <div class="card"><i class="fa-solid fa-seedling"></i><p>Support sustainable and smarter urban development.</p></div>
+    </div>
+  </section>
+
+  <section id="features">
+    <h2>Key Features</h2>
+    <div class="cards">
+      <div class="card"><i class="fa-solid fa-city"></i><h3>City Information</h3><p>Stores and organizes details about infrastructure, services, and amenities.</p></div>
+      <div class="card"><i class="fa-solid fa-plug"></i><h3>Public Services Data</h3><p>Updates and monitors key information regarding utilities and facilities.</p></div>
+      <div class="card"><i class="fa-solid fa-comment-dots"></i><h3>User Feedback</h3><p>Citizens can search details, report issues, and share feedback.</p></div>
+    </div>
+  </section>
+
+  <section id="roles">
+    <h2>Users & Admin Roles</h2>
+    <div class="roles">
+      <div class="role"><i class="fa-solid fa-user-tie"></i><h3>Administrators</h3><p>Manage city data, update public service information, and monitor infrastructure.</p></div>
+      <div class="role"><i class="fa-solid fa-user"></i><h3>Citizens</h3><p>Access city information, report service issues, and provide feedback.</p></div>
+    </div>
+  </section>
+
+  <section id="vision">
+    <h2>Vision</h2>
+    <p>Our vision is to create smarter, more connected cities where technology enhances governance, strengthens community engagement, and supports sustainable urban living.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact / Feedback</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Smart City Management Application. All rights reserved.</p>
+  </footer>
+</body>
+</html>
